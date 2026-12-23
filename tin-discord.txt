@@ -1,26 +1,33 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.3.1 (game 0.3.4b)
+📜 Trợ Lý Mèo | Cat Assistant 5.4.0 (game 0.3.4b)
 
 **CÓ GÌ MỚI**
-🗡 Tự Săn
-• Không đánh hạc và linh thú hiền gặp trong sự kiện
-• Chiêu bản mệnh luôn ra trước, kể cả khi game bật tự tốc chiến
-• Hai ô này bật sẵn, muốn tắt mod sẽ hỏi lại
+🪲 Xuân Thu Thiền (tên mới của Phiếu Chết)
+• Mod tự cất bản cứu mạng trước lúc nguy hiểm: lựa chọn đỏ hoặc tím, đột phá có thể chết, sắp hết thọ, bấm chạy Tự Săn
+• Chết thì thấy vì sao, bấm là quay lại bản sao gần nhất
+• Bật tắt ở Thêm > Sao lưu
 
-💀 Phiếu Chết
-• Chết thì thấy vì sao, bấm là quay lại bản sao lưu gần nhất
+🏠 Động phủ
+• Tab gọn lại: nơi có cây chín lên đầu, chạm tên mới xổ
+• Ghi thêm ao, chuồng, mẻ ủ. Ổ đầy hoặc ủ xong thì Hộp tin báo
 
-🔮 Hé lộ
-• Nút ghi rõ Bật (chấm xanh) / Tắt (chấm đỏ), thêm dòng Gieo ân, Gieo oán
+🐾 Tự Săn
+• Thêm Chọn quái theo cảnh giới và hệ, để trống thì săn mọi loài như cũ
 
-💬 Hộp tin nhắc thêm
-• Đồ tông ban, bổng lộc, sẹo đột phá
-• Xưởng làm xong, đoàn hàng bị cướp, đổi phẩm có lời
+💍 Pháp bảo và Ngự linh
+• Ghi trước văn sẽ ra khi nuốt
+• Đếm chiêu đang học, nói rõ còn thiếu gì để hóa hình
 
-📜 Treo thưởng quanh đây
-• Tính cả đường đi, việc đi không kịp thì báo trước
+🗺 Bí cảnh, Hé lộ, Hộp tin
+• Chỉ bước kế để tới đích và ra cửa
+• Hé lộ ghi Chữa thương, được tiếng tốt, mang tiếng ác
+• Nhắc Chính ma đại chiến sắp kết thúc
 
-🎯 Thêm mới
-• Chuỗi truyện ở Mục tiêu, Xin luận bàn ở Tông môn
-• Cách dùng Tỏa Linh Trận ở Tài vật
+🧹 Màn hình thoáng hơn
+• Bấm Đi tới không còn chữ che bản đồ
+• Bỏ khung nổi Có gì mới và nút mảnh ghép, nút mèo luôn hiện
+
+🔧 Sửa lỗi
+• iPhone đời cũ (Safari dưới 16.4) không chạy được mod. Máy bị lỗi này cần tải bản 5.4.0 và cài lại 1 lần
+• Máy hết chỗ mà mod vẫn báo đã sao lưu
 
 Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
