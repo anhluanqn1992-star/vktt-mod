@@ -1,33 +1,24 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.4.0 (game 0.3.4b)
+📜 Trợ Lý Mèo | Cat Assistant 5.4.1 (game 0.3.5)
 
 **CÓ GÌ MỚI**
-🪲 Xuân Thu Thiền (tên mới của Phiếu Chết)
-• Mod tự cất bản cứu mạng trước lúc nguy hiểm: lựa chọn đỏ hoặc tím, đột phá có thể chết, sắp hết thọ, bấm chạy Tự Săn
-• Chết thì thấy vì sao, bấm là quay lại bản sao gần nhất
-• Bật tắt ở Thêm > Sao lưu
+🩹 Theo game 0.3.5
+• Món có hạng Hạ, Thượng thuộc bộ đang gom, đang canh hay đã khóa không còn bị đưa vào danh sách bán. Ai bật bán Pháp khí, Đan hoặc Phù nên cập nhật sớm
+• Đang canh thấy cả tiệm bày món có hạng, ghi hạng cạnh giá
+• Tìm, Bộ đồ, săn món đếm đủ mọi hạng trong túi
+• Dẫn dược ghi theo luật mới. Chế tạo bỏ dòng lời lỗ, vì mẻ luyện nay có thể hỏng
 
-🏠 Động phủ
-• Tab gọn lại: nơi có cây chín lên đầu, chạm tên mới xổ
-• Ghi thêm ao, chuồng, mẻ ủ. Ổ đầy hoặc ủ xong thì Hộp tin báo
+⚡ Cấp bách, Hộp tin
+• Tin cùng loại gộp 1 dòng
+• Việc hại tới nhân vật xếp lên đầu
 
-🐾 Tự Săn
-• Thêm Chọn quái theo cảnh giới và hệ, để trống thì săn mọi loài như cũ
+💎 Dị bảo
+• Món lấy được ngay lên đầu, chỗ gần trước, ghi nơi và thời gian đi
 
-💍 Pháp bảo và Ngự linh
-• Ghi trước văn sẽ ra khi nuốt
-• Đếm chiêu đang học, nói rõ còn thiếu gì để hóa hình
+🧹 Gọn hơn
+• Tự Săn, Bí cảnh, Quanh đây, Tông môn, Luân Hồi, Ngự linh ngắn lại, phần chưa cần thu vào 1 nút
 
-🗺 Bí cảnh, Hé lộ, Hộp tin
-• Chỉ bước kế để tới đích và ra cửa
-• Hé lộ ghi Chữa thương, được tiếng tốt, mang tiếng ác
-• Nhắc Chính ma đại chiến sắp kết thúc
+💾 Mod tự sao lưu kiếp nhẹ hơn, đỡ khựng máy
 
-🧹 Màn hình thoáng hơn
-• Bấm Đi tới không còn chữ che bản đồ
-• Bỏ khung nổi Có gì mới và nút mảnh ghép, nút mèo luôn hiện
-
-🔧 Sửa lỗi
-• iPhone đời cũ (Safari dưới 16.4) không chạy được mod. Máy bị lỗi này cần tải bản 5.4.0 và cài lại 1 lần
-• Máy hết chỗ mà mod vẫn báo đã sao lưu
+📱 iPhone báo "Importing a module script failed": lỗi này chưa hết. Thử Cấu hình của game > Làm mới game. Đừng xoá dữ liệu trang trong Safari, sẽ mất save
 
 Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
