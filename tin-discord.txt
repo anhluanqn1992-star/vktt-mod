@@ -1,21 +1,15 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.6.1 (game 0.3.5h)
+📜 Trợ Lý Mèo | Cat Assistant 5.6.2 (game 0.3.5h)
 
 **CÓ GÌ MỚI**
-🎲 Luân Hồi làm lại cho dễ
-• Tick linh căn, hệ, thể chất nào là ra đủ đúng từng thứ
-• Thứ không thể ra cùng nhau thì khóa sẵn, chạm vào là thấy lý do
-• Gieo nhanh hơn nhiều, xong báo bao nhiêu lần, hết bao lâu
-• Chọn xuất thân, Thiên mệnh, lộ phí nằm chung một chỗ như Bến Vong Xuyên
+🎲 Luân Hồi: 3 mục dưới nút Gieo dễ dùng hơn
+• 🎯 Lọc kỹ hơn, miễn phí: xuất thân, chỉ số, đột phá, huyệt
+• 🪙 Mua chắc bằng điểm: chọn là kiếp sau chắc chắn có
+• 🧭 Đạo lộ và nhật ký
+• Chọn trong mục nào là có nút ngay trong mục đó, khỏi kéo lên
+• Gập lại vẫn thấy đã chọn gì, mở mục này thì hai mục kia tự gập
 
-🗡 Tự Săn
-• Lịch luyện đầy vẫn săn tiếp được, bấm Kệ, cứ săn là xong
-
-🐾 Hỏi Bot Mèo
-• Nhắc đỏ, vàng nào bấm cũng mở được cách xử lý
-• Có ✕ tắt nhanh từng nhắc, màn đầu gọn hơn
-
-📦 Sửa lỗi
-• Cài bằng tệp main.js rời bị ghi nhầm tên, không tự cập nhật
-• Lỗi trong mục Ủng Hộ khi bấm Ghé Shopee, TikTok
+🪙 Mở Thiên mệnh, xuất thân bằng điểm luân hồi ngay trong mod
+• Hỏi lại trước khi trừ điểm
+• Đã chọn món chắc chắn thì bấm Vào kiếp với các món này, không cần gieo
 
 Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
