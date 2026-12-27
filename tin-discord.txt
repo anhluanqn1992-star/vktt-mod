@@ -1,18 +1,14 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.6.3 (game 0.3.5l)
+📜 Trợ Lý Mèo | Cat Assistant 5.6.4 (game 0.3.5l)
 
 **CÓ GÌ MỚI**
-🧘 Kinh mạch làm lại từ đầu
-• 3 bộ rõ ràng: Bộ 1 Chiến đấu, Bộ 2 Bế quan, Bộ 3 Đột phá
-• Bấm bộ nào thì tuỳ chọn, nút Xếp và kết quả của bộ đó hiện ngay bên dưới
-• Mèo tự đọc chính đạo hay tà đạo, linh căn, thể chất, bản mệnh rồi xếp, đánh thử bằng trận của game mới chọn
-• Xem trước trên lưới có hình món, chạm Huyệt, Kinh lộ, Tương sinh, Nghịch để soi
-• Không hơn bộ đang đeo thì Mèo giữ nguyên, xếp xong vẫn hoàn tác được
-• Túi đầy thì game không cho tháo món, dọn túi trước sẽ xếp được bộ mạnh hơn
+👁 Đang canh: mỗi món chọn được canh tới khi nào
+• Có thêm 1: như cũ, mua được 1 cái là tự bỏ canh
+• Đủ số: đặt số cần có, chưa đủ thì Mèo vẫn canh và vẫn báo, đủ rồi mới tự bỏ
+• Canh mãi: mua rồi vẫn canh, tới khi đạo hữu tự bỏ
 
-🏯 Bí cảnh: không còn báo đang mở khi game đã đóng
-🗺 Truyền tống phù: sửa lại tầm đi cho đúng game
-⚡ Hết đứng máy khi mở Đang canh, Tổng quan lúc có món đang canh
-⏱ Máy bị lag: có nút Đo giật 20 giây để gửi cho Mèo xem
-💬 Mèo trả lời báo lỗi ngay trong mod
+🔥 Dị hỏa: biết trước lần thôn phệ này thành hay hỏng
+• Bật 🔮 Hé lộ, vào Bản thân > Dị hỏa > Thôn phệ
+• Từng ngọn ghi rõ THÀNH hay HỎNG, cần tỉ lệ trên bao nhiêu, uống kèm đan nào thì thành
+• Game gieo sẵn kết quả trong save, tải lại vẫn ra đúng số đó. Muốn đổi thì tăng tỉ lệ vượt số Mèo ghi
 
 Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
