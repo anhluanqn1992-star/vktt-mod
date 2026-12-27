@@ -1,27 +1,33 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.6.4 (game 0.3.5l)
+📜 Trợ Lý Mèo | Cat Assistant 5.6.5 (game 0.3.5l)
 
 🇻🇳 **CÓ GÌ MỚI**
-👁 Đang canh: mỗi món chọn được canh tới khi nào
-• Có thêm 1: như cũ, mua được 1 cái là tự bỏ canh
-• Đủ số: đặt số cần có, chưa đủ thì Mèo vẫn canh và vẫn báo, đủ rồi mới tự bỏ
-• Canh mãi: mua rồi vẫn canh, tới khi đạo hữu tự bỏ
+🕳 Tự Săn thêm chế độ Leo Vô Nhai Uyên
+• Tới Vô Nhai Uyên lúc vực đã mở thì chọn được, Mèo đánh từng tầng hộ
+• Không đủ sức đi tiếp thì rút ở thủ quan, ghi rõ gặp địch nào, hệ gì
+• Vực đổi tuần thì Mèo nhắc 1 dòng
 
-🔥 Dị hỏa: biết trước lần thôn phệ này thành hay hỏng
-• Bật 🔮 Hé lộ, vào Bản thân > Dị hỏa > Thôn phệ
-• Từng ngọn ghi rõ THÀNH hay HỎNG, cần tỉ lệ trên bao nhiêu, uống kèm đan nào thì thành
-• Game gieo sẵn kết quả trong save, tải lại vẫn ra đúng số đó. Muốn đổi thì tăng tỉ lệ vượt số Mèo ghi
+💾 Sao lưu
+• Mở màn đột phá là cất ngay một bản, bấm nhanh cũng không sót
+• ⏳ Xuân Thu Thiền: khoảng 5 năm game cất thêm một bản
+
+🌀 Hộp hỏi truyền tống có nút chỉ xem trên bản đồ, ghi còn đi bao lâu
+💡 Báo lỗi, góp ý gửi thẳng trong Thêm > Cài đặt, 1 tiếng một thư
+⚔ Icon Tự Săn mới, to và rõ hơn
 
 Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
 
 🇬🇧 **WHAT'S NEW**
-👁 Watching: choose how long each item stays watched
-• One more: as before, stops once you get 1
-• Target: set how many you need, Meow keeps watching and alerting until you have enough
-• Always: keeps watching after you buy, until you stop it
+🕳 Auto Hunt has a new Climb Wuya Abyss mode
+• Pick it at Wuya Abyss while it is open, and Meow fights floor by floor
+• Leaves at a gate floor when you are not strong enough, and says which enemy and element stops you
+• One reminder when the abyss changes each week
 
-🔥 Exotic Flame: know in advance if the next devour succeeds
-• Turn on 🔮 Reveal, go to Self > Exotic Flame > Devour
-• Each flame shows SUCCESS or FAILURE, the chance you need to beat, and which pill makes it succeed
-• The game stores the roll in your save, so reloading gives the same result. To change it, raise your chance above the number Meow shows
+💾 Backup
+• A copy is saved the moment the breakthrough screen opens, even if you tap fast
+• ⏳ Spring Autumn Cicada: another copy about every 5 in-game years
+
+🌀 The teleport prompt has a view on map button and shows the remaining travel time
+💡 Send bug reports and ideas right in More > Settings, one letter per hour
+⚔ New Auto Hunt icon, bigger and clearer
 
 The mod updates itself, or go to More > Settings > 🔄 Check for updates.
