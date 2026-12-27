@@ -1,6 +1,6 @@
 📜 Trợ Lý Mèo | Cat Assistant 5.6.4 (game 0.3.5l)
 
-**CÓ GÌ MỚI**
+🇻🇳 **CÓ GÌ MỚI**
 👁 Đang canh: mỗi món chọn được canh tới khi nào
 • Có thêm 1: như cũ, mua được 1 cái là tự bỏ canh
 • Đủ số: đặt số cần có, chưa đủ thì Mèo vẫn canh và vẫn báo, đủ rồi mới tự bỏ
@@ -12,3 +12,16 @@
 • Game gieo sẵn kết quả trong save, tải lại vẫn ra đúng số đó. Muốn đổi thì tăng tỉ lệ vượt số Mèo ghi
 
 Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
+
+🇬🇧 **WHAT'S NEW**
+👁 Watching: choose how long each item stays watched
+• One more: as before, stops once you get 1
+• Target: set how many you need, Meow keeps watching and alerting until you have enough
+• Always: keeps watching after you buy, until you stop it
+
+🔥 Exotic Flame: know in advance if the next devour succeeds
+• Turn on 🔮 Reveal, go to Self > Exotic Flame > Devour
+• Each flame shows SUCCESS or FAILURE, the chance you need to beat, and which pill makes it succeed
+• The game stores the roll in your save, so reloading gives the same result. To change it, raise your chance above the number Meow shows
+
+The mod updates itself, or go to More > Settings > 🔄 Check for updates.
