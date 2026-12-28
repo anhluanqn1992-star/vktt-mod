@@ -1,33 +1,27 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.6.5 (game 0.3.5l)
+📜 Trợ Lý Mèo | Cat Assistant 5.6.6 (game 0.3.5m)
 
 🇻🇳 **CÓ GÌ MỚI**
-🕳 Tự Săn thêm chế độ Leo Vô Nhai Uyên
-• Tới Vô Nhai Uyên lúc vực đã mở thì chọn được, Mèo đánh từng tầng hộ
-• Không đủ sức đi tiếp thì rút ở thủ quan, ghi rõ gặp địch nào, hệ gì
-• Vực đổi tuần thì Mèo nhắc 1 dòng
+☯ Kinh mạch dễ dùng hơn
+• Món đã giữ hay đã bỏ mà bán, vứt rồi thì vẫn gỡ khỏi danh sách được
+• Kiểu xếp có 3 nút: Mạnh nhất, Nhét đầy (kín ô, món phẩm cao trước), Lấp ô trống (giữ bộ đang đeo, chỉ thêm món)
+• Luôn giữ và Luôn bỏ tính riêng từng bộ, chạm để chọn, chạm lần nữa là thôi
+• Danh sách sắp theo phẩm cao hoặc thấp, món đang gắn hiện chữ xanh
+• Xếp xong thấy ngay món bị tháo, món mới gắn: chạm Giữ hoặc Bỏ rồi xếp lại
 
-💾 Sao lưu
-• Mở màn đột phá là cất ngay một bản, bấm nhanh cũng không sót
-• ⏳ Xuân Thu Thiền: khoảng 5 năm game cất thêm một bản
-
-🌀 Hộp hỏi truyền tống có nút chỉ xem trên bản đồ, ghi còn đi bao lâu
-💡 Báo lỗi, góp ý gửi thẳng trong Thêm > Cài đặt, 1 tiếng một thư
-⚔ Icon Tự Săn mới, to và rõ hơn
+🗺 Tìm không còn chỉ tới tông môn đã sập
+🛠 Theo game 0.3.5m
 
 Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
 
 🇬🇧 **WHAT'S NEW**
-🕳 Auto Hunt has a new Climb Wuya Abyss mode
-• Pick it at Wuya Abyss while it is open, and Meow fights floor by floor
-• Leaves at a gate floor when you are not strong enough, and says which enemy and element stops you
-• One reminder when the abyss changes each week
+☯ Meridians are easier to use
+• Items you kept or skipped can be cleared from the list even after you sold or dropped them
+• Arrange mode has 3 buttons: Strongest, Fill up (no empty cells, high grades first), Fill gaps (keeps your current set, only adds items)
+• Always keep and Always skip are saved for each set. Tap to choose, tap again to undo
+• Sort the list by high or low grade, equipped items are marked in green
+• After arranging you see what was taken off and added: tap Keep or Skip, then arrange again
 
-💾 Backup
-• A copy is saved the moment the breakthrough screen opens, even if you tap fast
-• ⏳ Spring Autumn Cicada: another copy about every 5 in-game years
-
-🌀 The teleport prompt has a view on map button and shows the remaining travel time
-💡 Send bug reports and ideas right in More > Settings, one letter per hour
-⚔ New Auto Hunt icon, bigger and clearer
+🗺 Search no longer points to fallen sects
+🛠 Updated for game 0.3.5m
 
 The mod updates itself, or go to More > Settings > 🔄 Check for updates.
