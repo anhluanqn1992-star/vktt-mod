@@ -1,27 +1,39 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.6.6 (game 0.3.5m)
+📜 Trợ Lý Mèo | Cat Assistant 5.6.7 (game 0.3.7a)
 
 🇻🇳 **CÓ GÌ MỚI**
-☯ Kinh mạch dễ dùng hơn
-• Món đã giữ hay đã bỏ mà bán, vứt rồi thì vẫn gỡ khỏi danh sách được
-• Kiểu xếp có 3 nút: Mạnh nhất, Nhét đầy (kín ô, món phẩm cao trước), Lấp ô trống (giữ bộ đang đeo, chỉ thêm món)
-• Luôn giữ và Luôn bỏ tính riêng từng bộ, chạm để chọn, chạm lần nữa là thôi
-• Danh sách sắp theo phẩm cao hoặc thấp, món đang gắn hiện chữ xanh
-• Xếp xong thấy ngay món bị tháo, món mới gắn: chạm Giữ hoặc Bỏ rồi xếp lại
+🔧 Theo kịp game 0.3.7a
+• Leo Vô Nhai Uyên: gặp việc ở bậc nghỉ thì mod chọn hộ rồi leo tiếp, không còn đứng lại
+• Hé lộ: hiện tu vi, chủ dược và tác dụng ở bậc nghỉ của các sự kiện mới
+• Tìm chủ dược đột phá: chỉ nơi và năm có
+• Linh Văn thể: ghi đúng đặc tính về trận và phù
+• Gợi ý hướng ý cảnh: tính đúng hướng chỉ ăn lúc máu thấp
 
-🗺 Tìm không còn chỉ tới tông môn đã sập
-🛠 Theo game 0.3.5m
+⚡ Mượt hơn
+• Tự Săn và lúc mở sự kiện có đánh nhau đỡ khựng
+• Máy để Đồ họa Thấp thì mod tự bật Chế độ nhẹ
+
+✨ Khác
+• Có bản mới thì hiện nút óng ánh ngay đầu khung mod, bấm là cập nhật
+• Tìm tông môn: hiện thêm các tông mới lập trong kiếp
+• Sửa lời chỉ dẫn Kinh mạch ghi sai tên nút
 
 Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
 
 🇬🇧 **WHAT'S NEW**
-☯ Meridians are easier to use
-• Items you kept or skipped can be cleared from the list even after you sold or dropped them
-• Arrange mode has 3 buttons: Strongest, Fill up (no empty cells, high grades first), Fill gaps (keeps your current set, only adds items)
-• Always keep and Always skip are saved for each set. Tap to choose, tap again to undo
-• Sort the list by high or low grade, equipped items are marked in green
-• After arranging you see what was taken off and added: tap Keep or Skip, then arrange again
+🔧 Up to date with game 0.3.7a
+• Wuya Abyss climb: the mod now picks a choice at rest steps and keeps climbing instead of stopping
+• Reveal: shows cultivation, prime herbs and rest-step effects in the new events
+• Search for breakthrough prime herbs: shows where and which year
+• Spirit Rune body: array and talisman traits are now described correctly
+• Intent path tips: paths that only work at low health are now scored correctly
 
-🗺 Search no longer points to fallen sects
-🛠 Updated for game 0.3.5m
+⚡ Smoother
+• Auto Hunt and events with fights stutter less
+• If the game is on Low graphics, the mod turns on Light mode by itself
+
+✨ Other
+• When an update is ready, a shiny button shows at the top of the mod window: tap it to update
+• Sect search: now also lists sects founded during this life
+• Fixed Meridians hints that named the wrong buttons
 
 The mod updates itself, or go to More > Settings > 🔄 Check for updates.
