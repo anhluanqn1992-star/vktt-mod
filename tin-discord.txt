@@ -1,39 +1,43 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.6.7 (game 0.3.7a)
+📜 Trợ Lý Mèo | Cat Assistant 5.6.8 (game 0.3.7c)
 
 🇻🇳 **CÓ GÌ MỚI**
-🔧 Theo kịp game 0.3.7a
-• Leo Vô Nhai Uyên: gặp việc ở bậc nghỉ thì mod chọn hộ rồi leo tiếp, không còn đứng lại
-• Hé lộ: hiện tu vi, chủ dược và tác dụng ở bậc nghỉ của các sự kiện mới
-• Tìm chủ dược đột phá: chỉ nơi và năm có
-• Linh Văn thể: ghi đúng đặc tính về trận và phù
-• Gợi ý hướng ý cảnh: tính đúng hướng chỉ ăn lúc máu thấp
+☯ Mục mới Giao lưu
+• Kênh Thế giới và 4 kênh khác, kết bạn, tin riêng
+• Tỉ thí online, mời thẳng hoặc dùng mã phòng
+• Xuất Ảnh khoe sau trận
+• Thắng thua, cấp bậc, bảng xếp hạng tuần
+• Có tin thì phong thư vàng hiện trên nút mèo. Không gửi save
 
-⚡ Mượt hơn
-• Tự Săn và lúc mở sự kiện có đánh nhau đỡ khựng
-• Máy để Đồ họa Thấp thì mod tự bật Chế độ nhẹ
+🧭 Hướng dẫn rõ hơn
+• Kinh mạch xếp theo mục đích, nhắc đeo đúng bộ
+• Dị bảo: cách ra, năm, tỉ lệ từng món
+• Năm khóa Thiên Môn: chỉ từng bước
+• Luân Hồi: gieo tới khi ra, nói rõ món không thể ra
 
-✨ Khác
-• Có bản mới thì hiện nút óng ánh ngay đầu khung mod, bấm là cập nhật
-• Tìm tông môn: hiện thêm các tông mới lập trong kiếp
-• Sửa lời chỉ dẫn Kinh mạch ghi sai tên nút
+⚔ Khác
+• Theo kịp game 0.3.7c, có hệ Quang
+• Tự Săn: săn mảnh kinh mạch theo phái, Săn êm
+• Tìm gọn hơn, mở mục và nạp save đỡ khựng
 
 Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
 
 🇬🇧 **WHAT'S NEW**
-🔧 Up to date with game 0.3.7a
-• Wuya Abyss climb: the mod now picks a choice at rest steps and keeps climbing instead of stopping
-• Reveal: shows cultivation, prime herbs and rest-step effects in the new events
-• Search for breakthrough prime herbs: shows where and which year
-• Spirit Rune body: array and talisman traits are now described correctly
-• Intent path tips: paths that only work at low health are now scored correctly
+☯ New Social tab
+• World chat and 4 more channels, friends, private messages
+• Online sparring, by invite or room code
+• Save a picture of your match result
+• Win/loss records, ranks, weekly ranking
+• A gold envelope on the cat button when something arrives. Your save is never sent
 
-⚡ Smoother
-• Auto Hunt and events with fights stutter less
-• If the game is on Low graphics, the mod turns on Light mode by itself
+🧭 Clearer guides
+• Meridians arranged by purpose, with reminders to wear the right set
+• Rare Treasures: how each appears, years, odds
+• Five Heavenly Gate locks: step by step
+• Reincarnation: rolls until it hits, says what cannot appear
 
-✨ Other
-• When an update is ready, a shiny button shows at the top of the mod window: tap it to update
-• Sect search: now also lists sects founded during this life
-• Fixed Meridians hints that named the wrong buttons
+⚔ Other
+• Up to date with game 0.3.7c, including the Light element
+• Auto Hunt: meridian pieces by path, Gentle hunt
+• Tidier Search, less stutter when opening tabs and loading a save
 
 The mod updates itself, or go to More > Settings > 🔄 Check for updates.
