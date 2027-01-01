@@ -1,43 +1,41 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.6.8 (game 0.3.7c)
+📜 Trợ Lý Mèo | Cat Assistant 5.6.9 (game 0.3.7d)
 
 🇻🇳 **CÓ GÌ MỚI**
-☯ Mục mới Giao lưu
-• Kênh Thế giới và 4 kênh khác, kết bạn, tin riêng
-• Tỉ thí online, mời thẳng hoặc dùng mã phòng
-• Xuất Ảnh khoe sau trận
-• Thắng thua, cấp bậc, bảng xếp hạng tuần
-• Có tin thì phong thư vàng hiện trên nút mèo. Không gửi save
+💬 Giao lưu
+• 3 kênh: Thế giới, Tân thủ, Xếp đồ (gửi được bảng kinh mạch)
+• Chat mượt hơn: rớt mạng không mất chữ, tải lại game không nháy
+• Vuốt trái để trả lời, cảm xúc, nhãn dán. Chạm tên xem chân dung, chỉ số
+• Đạo hiệu theo máy, 24 giờ đổi 1 lần. Lên bậc khó hơn, bậc đang có giữ nguyên
+• Xếp hạng tính theo tháng
+⚔️ Tỉ thí
+• Máy chủ về Đông Nam Á, mỗi trận một phòng riêng cho đỡ lag
+• Treo lời mời 30 phút, được mời thì nút mèo hiện kiếm chéo
+• Hai bên phải cùng bản game và cùng bản mod
+🔎 Tìm
+• Đan dược chọn nhanh theo thần thức, ngộ tính, căn cốt, thọ nguyên, ghi rõ tăng bao nhiêu
+• Nơi, bí cảnh xếp theo tên A–Z
+🛠 Sửa
+• Luân Hồi: chọn hệ trước hay linh căn trước đều được
+• Đang canh: hết dán nhầm HÀNG GIẢ cho món ở tiệm
 
-🧭 Hướng dẫn rõ hơn
-• Kinh mạch xếp theo mục đích, nhắc đeo đúng bộ
-• Dị bảo: cách ra, năm, tỉ lệ từng món
-• Năm khóa Thiên Môn: chỉ từng bước
-• Luân Hồi: gieo tới khi ra, nói rõ món không thể ra
-
-⚔ Khác
-• Theo kịp game 0.3.7c, có hệ Quang
-• Tự Săn: săn mảnh kinh mạch theo phái, Săn êm
-• Tìm gọn hơn, mở mục và nạp save đỡ khựng
-
-Mod tự cập nhật, hoặc vào Thêm > Cài đặt > 🔄 Kiểm bản mới.
+Tự cập nhật, hoặc Thêm > Cài đặt > 🔄 Kiểm bản mới.
 
 🇬🇧 **WHAT'S NEW**
-☯ New Social tab
-• World chat and 4 more channels, friends, private messages
-• Online sparring, by invite or room code
-• Save a picture of your match result
-• Win/loss records, ranks, weekly ranking
-• A gold envelope on the cat button when something arrives. Your save is never sent
+💬 Social
+• 3 channels: World, Newcomers, Builds (post your meridian board)
+• Smoother chat: no lost text, no flicker on reload
+• Swipe left to reply, reactions, stickers. Tap a name for stats
+• Names follow your device, one change every 24 hours. Ranks take longer, yours stays
+• Monthly ranking
+⚔️ Duels
+• Server moved to Southeast Asia, one private room per match for less lag
+• Open challenges last 30 minutes. Crossed swords mean an invite
+• Both players need the same game and mod version
+🔎 Search
+• Pills by Divine Sense, Comprehension, Constitution or lifespan, with exact gains
+• Places sortable A–Z
+🛠 Fixed
+• Reincarnation: pick element or Spiritual Root in any order
+• Watching: shop goods no longer tagged FAKE
 
-🧭 Clearer guides
-• Meridians arranged by purpose, with reminders to wear the right set
-• Rare Treasures: how each appears, years, odds
-• Five Heavenly Gate locks: step by step
-• Reincarnation: rolls until it hits, says what cannot appear
-
-⚔ Other
-• Up to date with game 0.3.7c, including the Light element
-• Auto Hunt: meridian pieces by path, Gentle hunt
-• Tidier Search, less stutter when opening tabs and loading a save
-
-The mod updates itself, or go to More > Settings > 🔄 Check for updates.
+Updates itself, or More > Settings > 🔄 Check for updates.
