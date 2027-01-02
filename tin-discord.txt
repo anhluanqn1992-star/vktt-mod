@@ -1,41 +1,39 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.6.9 (game 0.3.7d)
+📜 Trợ Lý Mèo | Cat Assistant 5.7.0 (game 0.3.7d)
 
 🇻🇳 **CÓ GÌ MỚI**
+🔄 Cập nhật mượt hơn trên mọi máy, hết cảnh cài xong lại quay về bản cũ
 💬 Giao lưu
-• 3 kênh: Thế giới, Tân thủ, Xếp đồ (gửi được bảng kinh mạch)
-• Chat mượt hơn: rớt mạng không mất chữ, tải lại game không nháy
-• Vuốt trái để trả lời, cảm xúc, nhãn dán. Chạm tên xem chân dung, chỉ số
-• Đạo hiệu theo máy, 24 giờ đổi 1 lần. Lên bậc khó hơn, bậc đang có giữ nguyên
-• Xếp hạng tính theo tháng
+• Vào kênh nhanh hơn, rớt mạng tự nối lại
+• 🔍 Soi đồ: chạm ảnh một người để xem kinh mạch, trang bị, ngự linh (người đó phải bật ở Cài đặt › Riêng tư)
+• ✉ Tin riêng: ai nhắn mới thì lên đầu, nhấn giữ để xóa cuộc trò chuyện
+• 🌐 Thêm kênh English (bật ở Giao lưu › Cài đặt)
+• Thẻ người chơi, bảng kinh mạch gọn hơn
+• Máy tính: bấm vào tin để thả cảm xúc, trả lời
+• Nói ở Tân thủ, Xếp đồ đã được cộng công lao
+• Bỏ nhãn dán
 ⚔️ Tỉ thí
-• Máy chủ về Đông Nam Á, mỗi trận một phòng riêng cho đỡ lag
-• Treo lời mời 30 phút, được mời thì nút mèo hiện kiếm chéo
-• Hai bên phải cùng bản game và cùng bản mod
-🔎 Tìm
-• Đan dược chọn nhanh theo thần thức, ngộ tính, căn cốt, thọ nguyên, ghi rõ tăng bao nhiêu
-• Nơi, bí cảnh xếp theo tên A–Z
-🛠 Sửa
-• Luân Hồi: chọn hệ trước hay linh căn trước đều được
-• Đang canh: hết dán nhầm HÀNG GIẢ cho món ở tiệm
+• Chia 4 mục: Lời mời, Rảnh, Xếp hạng, Phòng riêng
+• 🥇 Top 3 tháng có nhãn Thiên Bảng cạnh tên
+• Kiếp từng dùng mod đổi luật vẫn đấu vui, chỉ không tính điểm
+• Chung mạng hoặc dưới 20 giây không tính điểm
 
 Tự cập nhật, hoặc Thêm > Cài đặt > 🔄 Kiểm bản mới.
 
 🇬🇧 **WHAT'S NEW**
+🔄 Smoother updates, no more falling back
 💬 Social
-• 3 channels: World, Newcomers, Builds (post your meridian board)
-• Smoother chat: no lost text, no flicker on reload
-• Swipe left to reply, reactions, stickers. Tap a name for stats
-• Names follow your device, one change every 24 hours. Ranks take longer, yours stays
-• Monthly ranking
+• Faster to join, reconnects by itself
+• 🔍 View build: tap a player's picture to see meridians, gear and pets (they must allow it in Settings › Privacy)
+• ✉ Messages: newest chat on top, hold a chat to delete it
+• 🌐 New English channel
+• Smaller player cards and meridian boards
+• PC: click a message to react or reply
+• Newcomers and Builds chat now earns merit
+• Stickers removed
 ⚔️ Duels
-• Server moved to Southeast Asia, one private room per match for less lag
-• Open challenges last 30 minutes. Crossed swords mean an invite
-• Both players need the same game and mod version
-🔎 Search
-• Pills by Divine Sense, Comprehension, Constitution or lifespan, with exact gains
-• Places sortable A–Z
-🛠 Fixed
-• Reincarnation: pick element or Spiritual Root in any order
-• Watching: shop goods no longer tagged FAKE
+• 4 tabs: Invites, Free, Rank, Private room
+• 🥇 Monthly top 3 get a Top badge next to their name
+• Lives that used rule-changing mods can duel for fun, no points
+• Same network or under 20 seconds won't score
 
 Updates itself, or More > Settings > 🔄 Check for updates.
