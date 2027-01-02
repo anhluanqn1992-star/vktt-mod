@@ -1,39 +1,41 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.7.0 (game 0.3.7d)
+📜 Trợ Lý Mèo | Cat Assistant 5.7.1 (game 0.3.7e)
 
 🇻🇳 **CÓ GÌ MỚI**
-🔄 Cập nhật mượt hơn trên mọi máy, hết cảnh cài xong lại quay về bản cũ
-💬 Giao lưu
-• Vào kênh nhanh hơn, rớt mạng tự nối lại
-• 🔍 Soi đồ: chạm ảnh một người để xem kinh mạch, trang bị, ngự linh (người đó phải bật ở Cài đặt › Riêng tư)
-• ✉ Tin riêng: ai nhắn mới thì lên đầu, nhấn giữ để xóa cuộc trò chuyện
-• 🌐 Thêm kênh English (bật ở Giao lưu › Cài đặt)
-• Thẻ người chơi, bảng kinh mạch gọn hơn
-• Máy tính: bấm vào tin để thả cảm xúc, trả lời
-• Nói ở Tân thủ, Xếp đồ đã được cộng công lao
-• Bỏ nhãn dán
-⚔️ Tỉ thí
-• Chia 4 mục: Lời mời, Rảnh, Xếp hạng, Phòng riêng
-• 🥇 Top 3 tháng có nhãn Thiên Bảng cạnh tên
-• Kiếp từng dùng mod đổi luật vẫn đấu vui, chỉ không tính điểm
-• Chung mạng hoặc dưới 20 giây không tính điểm
+💬 Giao lưu đổi tên thành **Trò chuyện**
+• 5 kênh: Thế giới, Tân thủ (chỉ hỏi đáp), Tỉ thí, Xếp đồ, English. Nút Treo lời mời và Gửi kinh mạch nằm trên ô gõ
+• 🔍 Xem nhân vật người khác đầy đủ. Tắt ở Trò chuyện › Cài đặt
+• 🔴 Chấm đỏ khi có tin mới
+• Khung chat to hơn. Gõ @ để chọn tên người cần nhắc
+⚔️ **Đấu trường** (mục Tỉ thí cũ)
+• Nút Đấu lại: đấu liên tục với một người
+• Rớt mạng giữa trận: giữ 20 giây
+• Treo lời mời rồi đóng mèo: có người nhận thì đếm 5 giây
+• 🥇 Nhãn Thiên Bảng cập nhật mỗi giờ. Bảng tháng tính lại từ đầu
+🎲 **Luân Hồi**: đòi quá mức game có thể ra thì báo ngay, chỉ cách bỏ bớt. Ô không ra cùng nhau thì tắt
+🔮 Hé lộ không còn tự tắt khi lỗi
+🎭 Cài mod đồ họa thì ảnh nhân vật của mod đó hiện trong Trợ Lý Mèo
+⚠ Tuyệt Mệnh: game không cho nạp lại bản lưu nên không sao lưu
+🛠 Mod tự gửi mã lỗi, không kèm tên hay save
 
-Tự cập nhật, hoặc Thêm > Cài đặt > 🔄 Kiểm bản mới.
+Hai người cùng lên 5.7.1 mới đấu với nhau được.
+Tự cập nhật, hoặc Thêm › Cài đặt › 🔄 Kiểm bản mới.
 
 🇬🇧 **WHAT'S NEW**
-🔄 Smoother updates, no more falling back
-💬 Social
-• Faster to join, reconnects by itself
-• 🔍 View build: tap a player's picture to see meridians, gear and pets (they must allow it in Settings › Privacy)
-• ✉ Messages: newest chat on top, hold a chat to delete it
-• 🌐 New English channel
-• Smaller player cards and meridian boards
-• PC: click a message to react or reply
-• Newcomers and Builds chat now earns merit
-• Stickers removed
-⚔️ Duels
-• 4 tabs: Invites, Free, Rank, Private room
-• 🥇 Monthly top 3 get a Top badge next to their name
-• Lives that used rule-changing mods can duel for fun, no points
-• Same network or under 20 seconds won't score
+💬 **Social**
+• 5 channels: World, Help (Q&A only), Sparring, Builds, English. Post a challenge and Post my build sit above the text box
+• 🔍 View full builds. Hide yours in Social › Settings
+• 🔴 Red dot for new messages
+• Bigger chat area. Type @ to pick a name
+⚔️ **Arena** (was Sparring)
+• Rematch button
+• Dropped mid-duel? It is held for 20 seconds
+• Cat closed after a challenge? 5 second countdown
+• 🥇 Top badges refresh hourly. The monthly board starts over
+🎲 **Reincarnation**: impossible picks are switched off, and the mod tells you what to drop
+🔮 Reveal no longer turns itself off
+🎭 Portraits from graphics mods now show in Cat Assistant
+⚠ One Life: the game blocks loading saves, so no backups
+🛠 Error codes are sent automatically. No names, no saves
 
-Updates itself, or More > Settings > 🔄 Check for updates.
+Both players need 5.7.1 to duel.
+Updates itself, or More › Settings › 🔄 Check for updates.
