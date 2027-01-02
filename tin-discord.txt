@@ -1,41 +1,29 @@
-📜 Trợ Lý Mèo | Cat Assistant 5.7.1 (game 0.3.7e)
+📜 Trợ Lý Mèo | Cat Assistant 5.7.2 (game 0.3.7e)
 
 🇻🇳 **CÓ GÌ MỚI**
-💬 Giao lưu đổi tên thành **Trò chuyện**
-• 5 kênh: Thế giới, Tân thủ (chỉ hỏi đáp), Tỉ thí, Xếp đồ, English. Nút Treo lời mời và Gửi kinh mạch nằm trên ô gõ
-• 🔍 Xem nhân vật người khác đầy đủ. Tắt ở Trò chuyện › Cài đặt
-• 🔴 Chấm đỏ khi có tin mới
-• Khung chat to hơn. Gõ @ để chọn tên người cần nhắc
-⚔️ **Đấu trường** (mục Tỉ thí cũ)
-• Nút Đấu lại: đấu liên tục với một người
-• Rớt mạng giữa trận: giữ 20 giây
-• Treo lời mời rồi đóng mèo: có người nhận thì đếm 5 giây
-• 🥇 Nhãn Thiên Bảng cập nhật mỗi giờ. Bảng tháng tính lại từ đầu
-🎲 **Luân Hồi**: đòi quá mức game có thể ra thì báo ngay, chỉ cách bỏ bớt. Ô không ra cùng nhau thì tắt
-🔮 Hé lộ không còn tự tắt khi lỗi
-🎭 Cài mod đồ họa thì ảnh nhân vật của mod đó hiện trong Trợ Lý Mèo
-⚠ Tuyệt Mệnh: game không cho nạp lại bản lưu nên không sao lưu
-🛠 Mod tự gửi mã lỗi, không kèm tên hay save
+⚔️ Trò chuyện đổi thành **Đấu trường**
+• 🌟 **Thiên Bảng** 100 hạng: lúc đầu 100 NPC giữ chỗ, đánh từ hạng 100 leo lên. Thắng là lấy chỗ, người kia lùi xuống
+• 🗡 Đánh với bộ đã lưu của người giữ hạng trong màn Tỉ thí của game, họ không cần online
+• 🔍 Hạng nào cũng soi được chỉ số, chiêu, đồ đang dùng
+• 🔁 Bị vượt hạng thì mèo báo, bấm **Phục thù** đánh lại
+• 🔒 Tự chọn bộ giữ hạng
+• ⚡ **Nghịch Thiên Bảng** cho kiếp dùng mod đổi luật: xem trước, bản sau mở
+• 10 lượt mỗi ngày, thua nghỉ 2 phút, bảng làm mới mỗi tháng
+🧹 Đã bỏ kênh chat và tin riêng. Tỉ thí online, kết bạn, soi đồ, cấp bậc giữ nguyên
+🛠 Sửa lỗi mở Thêm › Sao lưu khi máy có bản lưu rỗng
 
-Hai người cùng lên 5.7.1 mới đấu với nhau được.
-Tự cập nhật, hoặc Thêm › Cài đặt › 🔄 Kiểm bản mới.
+Mod tự cập nhật, hoặc vào Thêm › Cài đặt › 🔄 Kiểm bản mới.
 
 🇬🇧 **WHAT'S NEW**
-💬 **Social**
-• 5 channels: World, Help (Q&A only), Sparring, Builds, English. Post a challenge and Post my build sit above the text box
-• 🔍 View full builds. Hide yours in Social › Settings
-• 🔴 Red dot for new messages
-• Bigger chat area. Type @ to pick a name
-⚔️ **Arena** (was Sparring)
-• Rematch button
-• Dropped mid-duel? It is held for 20 seconds
-• Cat closed after a challenge? 5 second countdown
-• 🥇 Top badges refresh hourly. The monthly board starts over
-🎲 **Reincarnation**: impossible picks are switched off, and the mod tells you what to drop
-🔮 Reveal no longer turns itself off
-🎭 Portraits from graphics mods now show in Cat Assistant
-⚠ One Life: the game blocks loading saves, so no backups
-🛠 Error codes are sent automatically. No names, no saves
+⚔️ Social is now the **Arena**
+• 🌟 **Heaven Board**, 100 ranks: 100 NPCs hold them at first, climb from rank 100. Win and the spot is yours, the loser drops down
+• 🗡 Fight the holder's saved build on the game's Sparring screen. They do not need to be online
+• 🔍 View stats, skills and gear at any rank
+• 🔁 Passed by someone? The cat tells you, tap **Revenge**
+• 🔒 Choose your own defense build
+• ⚡ **Defy Heaven Board** for lives with rule-changing mods: preview now, opens in a later version
+• 10 attempts a day, 2 minute rest after a loss, monthly reset
+🧹 Chat and private messages are gone. Online sparring, friends, builds and levels stay
+🛠 Fixed More › Backup failing with an empty backup
 
-Both players need 5.7.1 to duel.
-Updates itself, or More › Settings › 🔄 Check for updates.
+The mod updates itself, or go to More › Settings › 🔄 Check for updates.
